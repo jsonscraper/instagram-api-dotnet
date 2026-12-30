@@ -50,6 +50,7 @@ public sealed class Instagram : Client {
  public Task<byte[]> V1SearchUsersAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v1/search/users",parameters,ct);
  public Task<byte[]> V1SearchMusicAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v1/search/music",parameters,ct);
  public Task<byte[]> V1FbsearchPlacesAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v1/fbsearch/places",parameters,ct);
+ public Task<byte[]> V2LocationSearchAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/location/search",parameters,ct);
  public Task<byte[]> V1FbsearchTopsearchAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v1/fbsearch/topsearch",parameters,ct);
  public Task<byte[]> V2UserByIdAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/user/by/id",parameters,ct);
  public Task<byte[]> V2UserByUsernameAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/user/by/username",parameters,ct);
@@ -77,6 +78,7 @@ public sealed class Instagram : Client {
  public Task<byte[]> V2TrackByIdAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/track/by/id",parameters,ct);
  public Task<byte[]> V2HashtagByNameAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/hashtag/by/name",parameters,ct);
  public Task<byte[]> V2HashtagMediasTopAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/hashtag/medias/top",parameters,ct);
+ public Task<byte[]> GqlHashtagMediasAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/gql/hashtag/medias",parameters,ct);
  public Task<byte[]> V2HashtagMediasRecentAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/hashtag/medias/recent",parameters,ct);
  public Task<byte[]> V2HighlightByIdAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/highlight/by/id",parameters,ct);
  public Task<byte[]> V2SearchHashtagsAsync(IReadOnlyDictionary<string,object?>? parameters=null,CancellationToken ct=default)=>RequestAsync("/v2/search/hashtags",parameters,ct);

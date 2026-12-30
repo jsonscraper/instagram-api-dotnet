@@ -7,7 +7,7 @@
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://www.postman.com/jsonscraper/workspace/jsonscraper/collection/52903714-fe84d353-0a19-431f-a39d-1c2640d96fb0)
 
-Official C# / .NET client for the [jsonscraper Instagram Scraper API](https://jsonscraper.com/services/ig-scraper-api?utm_source=github&utm_medium=sdk&utm_campaign=instagram-api-dotnet&utm_content=readme). **97 documented GET routes**, simple installation, configurable requests, working examples, and responses ready for your application.
+Official C# / .NET client for the [jsonscraper Instagram Scraper API](https://jsonscraper.com/services/ig-scraper-api?utm_source=github&utm_medium=sdk&utm_campaign=instagram-api-dotnet&utm_content=readme). **99 documented GET routes**, simple installation, configurable requests, working examples, and responses ready for your application.
 
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="quickstart-mobile-dark.svg">
@@ -49,7 +49,7 @@ git clone https://github.com/jsonscraper/instagram-api-dotnet.git
 cd instagram-api-dotnet
 dotnet pack -c Release -o ./artifacts
 # In your application, use this local package folder:
-dotnet add package JsonScraper.InstagramApi --version 0.1.2 --source /absolute/path/to/instagram-api-dotnet/artifacts
+dotnet add package JsonScraper.InstagramApi --version 0.1.3 --source /absolute/path/to/instagram-api-dotnet/artifacts
 ```
 
 The package is built locally. A public NuGet release requires a separate nuget.org publishing connection.
@@ -101,7 +101,7 @@ The profile response follows this shape (shortened; fields can be absent or null
 
 ## Available methods
 
-97 named API methods are available. Start with these commonly used requests, then open the [complete method reference](endpoints.md) for every method and its parameters.
+99 named API methods are available. Start with these commonly used requests, then open the [complete method reference](endpoints.md) for every method and its parameters.
 
 | Use case | SDK method | Query parameters |
 | --- | --- | --- |

@@ -780,3 +780,18 @@ dotnet run --project examples/endpoints/v3_fbsearch_accounts -- --help
 dotnet run --project examples/endpoints/v3_fbsearch_places -- --help
 ```
 
+## Find Instagram posts and Reels ranked by hashtag relevance
+
+[Open the complete example](endpoints/gql_hashtag_medias/Program.cs) · `GET /gql/hashtag/medias`
+
+```sh
+dotnet run --project examples/endpoints/gql_hashtag_medias -- --help
+```
+
+## Search Instagram places by name
+
+[Open the complete example](endpoints/v2_location_search/Program.cs) · `GET /v2/location/search`
+
+```sh
+dotnet run --project examples/endpoints/v2_location_search -- --help
+```
